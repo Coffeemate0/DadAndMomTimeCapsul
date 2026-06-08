@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our Memories 📸</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <div class="petals" id="petals"></div>
+
+  <header class="page-header">
+    <a href="index.html" class="back-btn">← Home</a>
+    <h1 class="page-title">Our Memories <em>📸</em></h1>
+    <p class="page-sub">Every photo tells the story of us.</p>
+  </header>
+
+  <!-- HOW TO ADD PHOTOS — visible only in code, hidden on page -->
+  <!--
+    ╔══════════════════════════════════════════════════════════╗
+    ║  HOW TO ADD PHOTOS                                       ║
+    ║  1. Drop your image file into the /images/ folder.       ║
+    ║     Example: images/our-first-date.jpg                   ║
+    ║  2. Copy one <div class="mem-card"> block below and      ║
+    ║     paste it inside <div class="mem-grid">.              ║
+    ║  3. Change the <img src="..."> to your file path.        ║
+    ║  4. Update the <h3> title and <p> caption.               ║
+    ║  5. Save and push to GitHub — done! 🎉                   ║
+    ╚══════════════════════════════════════════════════════════╝
+  -->
+
+  <section class="mem-section">
+    <div class="mem-grid">
+
+      <!-- SAMPLE CARD 1 — replace with your own photo -->
+      <div class="mem-card">
+        <div class="mem-img-wrap">
+         <!-- <div class="mem-placeholder">📷<br/>Add a photo<br/><small>First picture in frame</small></div> -->
+           <img src="images1/IMG_3441.JPEG" alt="Our memory" loading="lazy" />
+         
+        </div>
+        <div class="mem-info">
+          <h3>Our First Picture in Frame</h3>
+          <p class="mem-date">March 16, 2026</p>
+          <p>Dad's First Gift Ever Received</p>
+        </div>
+      </div>
+
+      <!-- SAMPLE CARD 2 -->
+      <div class="mem-card">
+        <div class="mem-img-wrap">
+          <img src="images1/IMG_3906.PNG" alt="Our memory" loading="lazy" />
+          <!--<div class="mem-placeholder">📷<br/>Add a photo<br/><small>images/your-photo.jpg</small></div>-->
+        </div>
+        <div class="mem-info">
+          <h3>Our First Beach Trip</h3>
+          <p class="mem-date">April 7, 2026</p>
+          <p>First Beach trip with Mom's Family</p>
+        </div>
+      </div>
+
+      <!-- SAMPLE CARD 3 -->
+      <div class="mem-card">
+        <div class="mem-img-wrap">
+         <!-- <div class="mem-placeholder">📷<br/>Add a photo<br/><small>images/your-photo.jpg</small></div>-->
+           <img src="images1/kayak.JPEG" alt="Our memory" loading="lazy" />
+          
+        </div>
+        <div class="mem-info">
+          <h3>Our First Beach Kayak </h3>
+          <p class="mem-date">April 7, 2026</p>
+          <p>Dad is a bit scared because its his first time</p>
+        </div>
+      </div>
+
+      <!-- ✂ COPY FROM HERE to add more cards
+      <div class="mem-card">
+        <div class="mem-img-wrap">
+          <img src="images/YOURFILE.jpg" alt="Description" loading="lazy" />
+        </div>
+        <div class="mem-info">
+          <h3>Title Here</h3>
+          <p class="mem-date">Month DD, YYYY</p>
+          <p>Your caption here.</p>
+        </div>
+      </div>
+      COPY TO HERE ✂ -->
+
+    </div>
+  </section>
+
+  <footer class="footer">
+    <a href="index.html" class="pill">← Back to Home</a>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

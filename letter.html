@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A Letter for You 💌</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Dancing+Script:wght@500;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+</head>
+<body class="letter-page">
+
+  <div class="petals" id="petals"></div>
+
+  <header class="page-header">
+    <a href="index.html" class="back-btn">← Home</a>
+    <h1 class="page-title">A Letter <em>for You</em></h1>
+  </header>
+
+  <section class="letter-section">
+    <div class="envelope-wrap">
+      <div class="envelope" id="envelope">
+        <div class="env-flap"></div>
+        <div class="env-body">
+          <div class="env-heart">💌</div>
+          <p class="env-tap">tap to open</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="letter-paper" id="letter" style="display:none;">
+      <div class="letter-inner">
+        <p class="letter-greeting">My love,</p>
+
+        <!-- ✏️ EDIT THIS SECTION — write your letter here -->
+        <p>
+          Since January 16, 2026, you've been the person I look forward to talking to every single day.
+          You make ordinary moments feel extraordinary just by being in them.
+        </p>
+        <p>
+          I don't have the perfect words — but I have this:
+          I am so glad you're mine, and I am so glad to be yours.
+        </p>
+        <p>
+          Every memory we make is one I'll keep forever. And this little corner of the internet?
+          It's proof that what we have is worth saving, worth celebrating, worth coming back to.
+        </p>
+        <p>
+          No matter when you're reading this — whether it's tomorrow, next year, or years from now —
+          know that I meant every word, every moment, every smile.
+        </p>
+        <!-- ✏️ END OF EDITABLE SECTION -->
+
+        <p class="letter-closing">
+          Always yours,<br/>
+          <span class="letter-sig">
+            <!-- Change "Your Name" below -->
+            Your Person 💛
+          </span>
+        </p>
+
+        <div class="letter-deco">✦ ✦ ✦</div>
+
+        <div class="letter-date" id="letter-date"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REASONS I LOVE YOU -->
+  <section class="reasons-section" id="reasons" style="display:none;">
+    <h2 class="section-title">Reasons I Love You</h2>
+    <div class="reasons-grid">
+      <!-- ✏️ Edit these reasons or add more -->
+      <div class="reason-card"><span>01</span><p>Your laugh is my favourite sound.</p></div>
+      <div class="reason-card"><span>02</span><p>The way you care for the people around you.</p></div>
+      <div class="reason-card"><span>03</span><p>How you make me feel seen, every single day.</p></div>
+      <div class="reason-card"><span>04</span><p>Your strength even when things are hard.</p></div>
+      <div class="reason-card"><span>05</span><p>The little things — you notice them, too.</p></div>
+      <div class="reason-card"><span>06</span><p>Simply — you. Just you.</p></div>
+    </div>
+  </section>
+
+  <footer class="footer" id="letter-footer" style="display:none;">
+    <a href="index.html" class="pill">← Back to Home</a>
+    <a href="quiz.html" class="pill pill-gold">Play Our Quiz 🎮</a>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script>
+    const envelope = document.getElementById('envelope');
+    const letter   = document.getElementById('letter');
+    const reasons  = document.getElementById('reasons');
+    const lFooter  = document.getElementById('letter-footer');
+    const lDate    = document.getElementById('letter-date');
+
+    // Set today's date on the letter
+    lDate.textContent = new Date().toLocaleDateString('en-US', { year:'numeric', month:'long', day:'numeric' });
+
+    envelope.addEventListener('click', () => {
+      envelope.classList.add('open');
+      setTimeout(() => {
+        envelope.closest('.envelope-wrap').style.display = 'none';
+        letter.style.display  = 'block';
+        reasons.style.display = 'block';
+        lFooter.style.display = 'flex';
+        letter.classList.add('fade-in');
+        reasons.classList.add('fade-in');
+      }, 700);
+    });
+  </script>
+</body>
+</html>
